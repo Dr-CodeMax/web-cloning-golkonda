@@ -1,0 +1,655 @@
+<html>
+<head>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="gollogo.png">
+<title>Best Luxury Hotel In Hyderabad</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "georgia", serif;
+}
+header {
+  background-color: #5a0f0f;
+  padding: 0 150px;
+}
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: 0.5s;
+}
+.logo img {
+  height: 100px;
+  background-color: #5a0f0f;
+}
+.aboutlogo img{
+    height: 100px;
+    background-color: #fff;
+}
+.nav-links {
+  display: flex;
+  gap: 60px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 15px;
+  letter-spacing: 0;
+  font-weight: 500 ;
+  text-transform: uppercase;
+}
+
+.nav-links a:hover {
+  opacity: 0.8;
+  text-decoration: underline;
+  transition: 1s;
+}
+.navbook a {
+  text-decoration: none;
+  background-color: #5a0f0f;
+  border: 1px solid #fff;
+  padding: 12px 28px;
+  color:white;
+  font-size: 17.5px;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+@media (max-width: 992px) {
+  header {
+    padding: 15px 30px;
+  }
+
+  .nav-links {
+    display: none;
+  }
+}
+.video-wrapper{
+    position: relative;
+    width: 100%;
+    height: 100vh;          
+    overflow: hidden;
+}
+
+.video-wrapper video{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;         
+    transform: translate(-50%, -50%);
+    cursor: pointer;
+}
+.tap-note{
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    background: rgba(0,0,0,0.6);
+    color: #ffffff;
+    padding: 8px 12px;
+    font-size: 14px;
+    border-radius: 4px;
+}
+        
+        
+.duration{
+    background-color: #e0e0e0;    
+    padding: 40px 100px;           
+    width: 100%;
+    display: flex;
+    justify-content: center;       
+    align-items: center;           
+}
+
+.duration form{
+    color: maroon;                
+    font-weight: 600;
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.duration input[type="date"]{
+    padding: 6px 10px;
+    border: 1px solid #999;
+    border-radius: 4px;
+    color: maroon;
+    font-weight: 500;
+}
+
+.abouthotel{
+    text-align: center;          
+    padding: 60px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+.abouthotel .logo img{
+    width: 120px;
+    margin-bottom: 20px;
+}
+.attracthead{
+    color: #c9a14a;            
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    line-height: 1.3;
+}
+.abouthotel p{
+    color: #000;                  
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+.location-info{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.info-item{
+    font-size: 15px;
+    color: #333;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+}
+.accom{
+    display: flex;                  
+    align-items: center;
+    gap: 50px;
+    padding: 60px 80px;
+    background: #fff;
+}
+.accom-image img{
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+.accom-content{
+    max-width: 420px;
+}
+
+.accom-content h3{
+    color: maroon;
+    font-size: 24px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.accom-content p{
+    color: #000;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+.book-btn a{
+    display: inline-block;
+    padding: 10px 28px;
+    border: 2px solid maroon;
+    background-color: #fff;
+    color: gold;
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+@media(max-width: 900px){
+    .accom{
+        flex-direction: column;
+        padding: 40px 20px;
+    }
+
+    .accom-content{
+        text-align: center;
+    }
+}
+.food{
+
+    display: flex;            
+    align-items: center;
+    gap: 50px;
+    padding: 60px 80px;
+    background-color: lightgray;
+}
+.food-content{
+    padding-left: 150px;
+    max-width: 420px;
+}
+
+.food-content h3{
+    color: maroon;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.food-content p{
+    color: #000;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+.food-image img{
+    width: 100%;
+    max-width: 700px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+@media(max-width:900px){
+    .food{
+        flex-direction: column;
+        text-align: center;
+    }
+}.Event{
+    display: flex;                    
+    align-items: center;
+    gap: 50px;
+    padding: 60px 80px;
+    background: #fff;
+}
+.Event-image img{
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+.Event-content{
+    max-width: 420px;
+}
+
+.Event-content h3{
+    color: maroon;
+    font-size: 24px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.Event-content p{
+    color: #000;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+.navbook a:hover{
+    background-color: gold;
+    color: maroon;
+    cursor: pointer;
+}
+.book-btn a{
+    display: inline-block;
+    padding: 10px 28px;
+    border: 2px solid maroon;
+    background-color: #fff;
+    color: gold;
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.book-btn a:hover{
+    background: maroon;
+    color: #fff;
+    cursor: pointer;
+}
+@media(max-width: 900px){
+    .Event{
+        flex-direction: column;
+        padding: 40px 20px;
+    }
+
+    .Event-content{
+        text-align: center;
+    }
+}
+.footer{
+    background-color: #5a0000;
+    color: #ffffff;
+    padding: 60px 80px 30px;
+    font-family: Arial, sans-serif;
+}
+
+.footer-container{
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.footer-col{
+    min-width: 200px;
+}
+
+.footer-col h4{
+    font-size: 16px;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+.map iframe{
+    width: 230px;
+    height: 180px;
+    border: none;
+}
+.footer-col p{
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+.footer-links{
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li{
+    margin-bottom: 10px;
+}
+
+.footer-links a{
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-links a:hover{
+    text-decoration: underline;
+}
+.newsletter{
+    display: flex;
+    border-bottom: 1px solid #fff;
+    width: 220px;
+    margin-bottom: 20px;
+}
+
+.newsletter input{
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #fff;
+    width: 100%;
+    padding: 6px 0;
+}
+
+.newsletter button{
+    background: none;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    font-size: 14px;
+}
+.social-icons{
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a{
+    width: 36px;
+    height: 36px;
+    border: 1px solid #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover{
+    background: #fff;
+    color: #5a0000;
+}
+.footer-logo img{
+    width: 140px;
+}
+.footer hr{
+    border: none;
+    border-top: 1px solid rgba(255,255,255,0.4);
+    margin: 40px 0 20px;
+}
+.copyright{
+    font-size: 13px;
+}
+@media(max-width:900px){
+    .footer-container{
+        flex-direction: column;
+        gap: 40px;
+    }
+}
+.duration-book a{
+      text-decoration: none;
+  background-color: #5a0f0f;
+  border: 1px solid #fff;
+  padding: 12px 28px;
+  color:white;
+  font-size: 17.5px;
+  letter-spacing: 1px;
+  transition: all 0.3s ease
+
+}
+.duration-book a:hover{
+        background-color: gold;
+    color: maroon;
+    cursor: pointer;
+
+}
+
+
+
+</style>
+</head>
+
+<body>
+    <header id="mainHeader" class="transparent">
+        <nav class="navbar">
+             <div class="logo">
+                <img src="logo17.png">
+            </div>
+             <div class="nav-links">
+                <a href="#">Accommodation</a>
+                <a href="#">Food & Beverage</a>
+                <a href="#">Conferencing & Events</a>
+                <a href="#">Gallery</a>
+            </div>
+             <div class="navbook">
+                <a href="#">BOOK NOW</a>
+            </div>
+        </nav>
+    </header>
+     <div class="video-wrapper">
+        <video controls id="heroVideo" autoplay muted loop playsinline>
+            <source src="Hotelvideo.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        
+        <div class="tap-note">Click video to enable sound</div>
+        </div>
+         <script>
+         const video = document.getElementById("heroVideo");
+         video.addEventListener("click", () => {
+            video.muted = false;
+        });
+        </script>
+         <div class="duration">
+            <form >
+                 ARRIVAL DATE  <input type="date">
+                 DEPARTURE DATE <input type="date">
+                
+             <div class="duration-book">
+                <a href="#">BOOK NOW</a>
+            </div> 
+            </form>
+        </div>
+
+        <div class="abouthotel">
+    
+             <div class="aboutlogo">
+                <img src="logo16.png">
+            </div>
+
+            <h1 class="attracthead">
+                LUXURY HOTELS IN HYDERABAD WHERE
+                 HERITAGE MEETS SOPHISTICAION.
+            </h1>
+            <p>
+                Hyderabad is a city where heritage meets a cosmopolitan skyline. At The Golkonda, a Luxury Hotel in Hyderabad, this duality comes alive - offering a stay that feels both rooted in tradition and effortlessty modern. Perfectly located in the heart of the city. The Golkonda has become one of the Best Hotels To Stay In Hyderabad, where business travellers, families, couples, and global explorers converge. For three decades we've had the honour of serving patrons of this city in true Nizami style. Situated at the heart of Hyderabad, we have been a melting pot of comfort and luxury for businessmen, leisure travellers and families with first-class facilities and an experience that is truly The heart of Hyderabad!
+            </p>
+             
+              <div class="location-info">
+                <div class="info-item">✈️ <span>30 minutes to RGIA</span></div>
+                <div class="info-item">🏙️ <span>40 minutes to Hitech City</span></div>
+                <div class="info-item">💼 <span>45 minutes to Financial District</span></div>
+            </div>
+        </div>
+        <div class="accom">
+
+    
+    <div class="accom-image">
+        <img src="accom1.webp" alt="Accommodation Room">
+    </div>
+
+    
+    <div class="accom-content">
+        <h3>ACCOMMODATION</h3>
+
+        <p>
+            Whether you're planning for a weekend escape, a polished corporate stay,
+            or a grand celebration, The Golkonda is more than a place to rest – it is
+            a lifestyle experience. Make your Premium Room Booking in Hyderabad with
+            us and discover a place where elegance meets authenticity.
+        </p>
+
+        <div class="book-btn down">
+            <a href="#">BOOK NOW</a>
+        </div>
+    </div>
+
+</div>
+<div class="food">
+
+        <div class="food-content">
+        <h3>FOOD & BEVERAGES</h3>
+
+        <p>
+            At The Golkonda, every meal is an experience, where heritage and
+            contemporary flair converge. As one of the best food and beverage
+            destinations in Hyderabad, our collection of dining venues offers
+            curated journeys for every palate, from regal indulgence to casual
+            sophistication.
+        </p>
+
+        <div class="book-btn down">
+            <a href="#">BOOK NOW</a>
+        </div>
+    </div>
+
+   
+    <div class="food-image">
+        <img src="food1.jpg" alt="Dining Room">
+    </div>
+
+</div>
+<div class="Event">
+
+      <div class="Event-image">
+        <img src="event1.jpg" alt="Accommodation Room">
+    </div>
+
+       <div class="Event-content">
+        <h3> CONFERENCE & EVENTS </h3>
+
+        <p>
+            At The Golkonda, every event is crafted to leave a lasting impression. Recognised among the best banquet halls in Hyderabad, our versatile venues cater to corporate meetings, social gatherings, and grand celebrations, both indoors and amidst our stunning outdoor spaces.
+        </p>
+
+        <div class="book-btn down">
+            <a href="#">BOOK NOW</a>
+        </div>
+    </div>
+
+</div>
+<footer class="footer">
+
+    <div class="footer-container">
+
+            <div class="footer-col">
+            <h4>LOCATION</h4>
+
+            <div class="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3807.152277670033!2d78.4537234!3d17.404478299999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb97406a8572c3%3A0xa02e681b1a4add23!2sThe%20Golkonda%20Hotel!5e0!3m2!1sen!2sin!4v1769596609716!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h4>CONTACT US</h4>
+
+            <p>
+                The Golkonda Hotel<br>
+                Banjara Hills<br>
+                Hyderabad, Telangana - 500028
+            </p>
+
+            <p>
+                Email:<br>
+                info@thegolkondahotel.com
+            </p>
+
+            <p>
+                Call us: 040 66110101
+            </p>
+        </div>
+
+        <div class="footer-col">
+            <h4>About Us</h4>
+
+            <ul class="footer-links">
+                <li><a href="#">Explore Hyderabad</a></li>
+                <li><a href="#">Terms & Conditions</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Careers</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Sign up for our newsletter</h4>
+
+            <div class="newsletter">
+                <input type="email" placeholder="Email id">
+                <button>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-col footer-logo">
+            <img src="logo17.png" alt="The Golkonda Hotel">
+        </div>
+
+    </div>
+
+    
+
+    <p class="copyright">
+        2026 Golkonda Hotel, Inc. All Rights Reserved.
+    </p>
+
+</footer>
+
+
+
+</body>
+</html>
